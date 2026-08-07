@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neff Precision Appraisal Group — Ohio Vehicle Appraisers</title>
+<meta name="description" content="Licensed Ohio vehicle appraisers for total-loss settlement and diminished-value claims. Free instant gap check, certified reports same day, $500 flat.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="logo" href="#top" aria-label="Neff Precision Appraisal Group, home">
+      <!-- PLACEHOLDER: replace with client's supplied logo file, assets/img/npag-logo.png -->
+      <span class="logo__mark">NPAG</span>
+      <span class="logo__rule" aria-hidden="true"></span>
+      <span class="logo__sub">Neff Precision Appraisal Group</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--ghost site-header__phone" href="tel:+15135550142">
+      (513) 555-0142 <!-- PLACEHOLDER phone -->
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+      <span class="sr-only">Menu</span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+    </button>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+    <a href="#services">Services</a>
+    <a href="#how-it-works">How it works</a>
+    <a href="#faq">FAQ</a>
+    <a href="tel:+15135550142">(513) 555-0142</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ===================== HERO + TOOL ===================== -->
+  <section id="top" class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">Licensed vehicle appraisers · Ohio</p>
+        <h1>Your insurer's number is not the last word.</h1>
+        <p class="lead">We appraise total-loss and diminished-value claims across Ohio. Start with a free preliminary check — enter your VIN and the offer on the table. No email required.</p>
+      </div>
+
+      <div class="tool-card" id="tool">
+        <div class="tool-card__tabs" role="tablist" aria-label="Gap check type">
+          <button type="button" role="tab" id="tab-total-loss" aria-controls="panel-total-loss" aria-selected="true" class="tool-card__tab is-active" data-tab="total-loss">Total loss</button>
+          <button type="button" role="tab" id="tab-dv" aria-controls="panel-dv" aria-selected="false" class="tool-card__tab" data-tab="dv" tabindex="-1">Diminished value</button>
+        </div>
+
+        <!-- ---------- TOTAL LOSS PANEL ---------- -->
+        <form class="tool-card__panel" id="panel-total-loss" role="tabpanel" aria-labelledby="tab-total-loss" novalidate>
+
+          <div class="field field--vin">
+            <label for="vin-input-tl">Vehicle VIN</label>
+            <div class="vin-plate" data-vin-plate>
+              <input
+                type="text"
+                id="vin-input-tl"
+                name="vin"
+                class="vin-plate__input"
+                maxlength="17"
+                autocomplete="off"
+                autocapitalize="characters"
+                spellcheck="false"
+                inputmode="text"
+                placeholder="1HGCV1F34LA012345"
+                aria-describedby="vin-error-tl vin-year-tl"
+              >
+              <div class="vin-plate__cells" aria-hidden="true" data-cell-container></div>
+            </div>
+            <p class="vin-year" id="vin-year-tl" data-vin-year hidden></p>
+            <p class="field-error" id="vin-error-tl" data-vin-error role="alert" hidden></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="mileage-tl">Current mileage</label>
+              <input type="text" inputmode="numeric" id="mileage-tl" name="mileage" placeholder="62,400" data-mileage>
+            </div>
+            <div class="field">
+              <label for="offer-tl">Insurer's offer</label>
+              <div class="field--money">
+                <span aria-hidden="true">$</span>
+                <input type="text" inputmode="numeric" id="offer-tl" name="offer" placeholder="18,500" data-offer>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary tool-card__submit" data-submit>
+            <span data-submit-label>Run gap check</span>
+          </button>
+          <p class="tool-card__helper">Preliminary estimate from comparable Ohio listings. Not an appraisal.</p>
+
+          <div class="result-card" data-result hidden aria-live="polite"></div>
+        </form>
+
+        <!-- ---------- DIMINISHED VALUE PANEL ---------- -->
+        <form class="tool-card__panel" id="panel-dv" role="tabpanel" aria-labelledby="tab-dv" hidden novalidate>
+
+          <div class="field field--vin">
+            <label for="vin-input-dv">Vehicle VIN</label>
+            <div class="vin-plate" data-vin-plate>
+              <input
+                type="text"
+                id="vin-input-dv"
+                name="vin"
+                class="vin-plate__input"
+                maxlength="17"
+                autocomplete="off"
+                autocapitalize="characters"
+                spellcheck="false"
+                inputmode="text"
+                placeholder="1HGCV1F34LA012345"
+                aria-describedby="vin-error-dv vin-year-dv"
+              >
+              <div class="vin-plate__cells" aria-hidden="true" data-cell-container></div>
+            </div>
+            <p class="vin-year" id="vin-year-dv" data-vin-year hidden></p>
+            <p class="field-error" id="vin-error-dv" data-vin-error role="alert" hidden></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="mileage-dv">Current mileage</label>
+              <input type="text" inputmode="numeric" id="mileage-dv" name="mileage" placeholder="62,400" data-mileage>
+            </div>
+            <div class="field">
+              <label for="repair-dv">Cost of repairs</label>
+              <div class="field--money">
+                <span aria-hidden="true">$</span>
+                <input type="text" inputmode="numeric" id="repair-dv" name="repair" placeholder="6,200" data-repair>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="severity-dv">Damage severity</label>
+            <select id="severity-dv" name="severity" data-severity>
+              <option value="Minor">Minor</option>
+              <option value="Moderate" selected>Moderate</option>
+              <option value="Severe">Severe</option>
+              <option value="Structural">Structural</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn--primary tool-card__submit" data-submit>
+            <span data-submit-label>Run gap check</span>
+          </button>
+          <p class="tool-card__helper">Preliminary estimate from comparable Ohio listings. Not an appraisal.</p>
+
+          <div class="result-card" data-result hidden aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STAT STRIP ===================== -->
+  <section class="stat-strip">
+    <div class="wrap stat-strip__inner">
+      <div class="stat"><span class="stat__num">$4,000</span><span class="stat__label">average recovered</span></div>
+      <div class="stat"><span class="stat__num">$500</span><span class="stat__label">flat fee, no percentage</span></div>
+      <div class="stat"><span class="stat__num">Same day</span><span class="stat__label">report turnaround</span></div>
+      <div class="stat"><span class="stat__num">Ohio</span><span class="stat__label">licensed and insured</span></div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services" class="section">
+    <div class="wrap">
+      <p class="eyebrow">Services</p>
+      <h2>Two claims. One documented number.</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Total loss settlement</h3>
+          <p>The insurer declared your vehicle a total loss and put a number in front of you. We document what it was actually worth on the Ohio market the day before the loss — trim, options, mileage, condition, and real comparable sales.</p>
+        </article>
+        <article class="service-card">
+          <h3>Diminished value</h3>
+          <p>Your vehicle was repaired and returned to you, but it now carries an accident on its record. That history costs you money the moment you try to sell or trade it. We document how much.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section id="how-it-works" class="section section--tight">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Same-day, start to finish.</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num">01</span>
+          <p>Send the VIN, photos, and the insurer's valuation report.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">02</span>
+          <p>We pull comparable Ohio market data and review the file line by line.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">03</span>
+          <p>You receive a signed, stamped appraisal report the same day.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== WHO YOU'RE HIRING ===================== -->
+  <section class="section section--who">
+    <div class="wrap who-grid">
+      <div>
+        <p class="eyebrow">Who you're hiring</p>
+        <h2>We only take work we can defend.</h2>
+        <ul class="credentials">
+          <!-- PLACEHOLDER — replace all credentials before launch. -->
+          <li>Ohio Licensed Motor Vehicle Damage Appraiser · License #OH-00000000</li>
+          <li>18 years appraising vehicles in southwest Ohio</li>
+          <li>2,400+ completed appraisals</li>
+          <li>Member, International Automotive Appraisers Association</li>
+        </ul>
+        <p class="who-quote">If your insurer's offer is fair, we will tell you that before you pay us anything.</p>
+        <!--
+        <figure class="who-photo">
+          <img src="assets/img/neff-portrait.jpg" alt="">
+          <figcaption>PLACEHOLDER — Neff's photograph</figcaption>
+        </figure>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section id="faq" class="section">
+    <div class="wrap wrap--narrow">
+      <p class="eyebrow">FAQ</p>
+      <h2>What people ask before calling.</h2>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Does the gap check obligate me to anything?</summary>
+          <p>No. It runs in your browser, it asks for no contact details, and nothing is sent to us unless you call or email.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How accurate is the preliminary number?</summary>
+          <p>It is an estimate built from comparable listings, not an inspection. It tells you whether a gap is likely and roughly how large. A certified report is the document that carries weight in a claim.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will my insurer accept your report?</summary>
+          <p>Most Ohio auto policies contain an appraisal clause that lets either side bring in an independent appraiser when there is a disagreement over value. Our report is written for that process.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What do you need from me?</summary>
+          <p>The VIN, photographs of the vehicle, and the insurer's own valuation report. That is usually enough to start the same day.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section section--dark contact">
+    <div class="wrap contact__inner">
+      <h2>Call us. We answer the same day.</h2>
+      <a class="contact__phone" href="tel:+15135550142">(513) 555-0142</a> <!-- PLACEHOLDER -->
+      <a class="contact__email" href="mailto:claims@neffappraisal.com">claims@neffappraisal.com</a> <!-- PLACEHOLDER -->
+      <p class="contact__hours">Monday to Saturday, 8am – 7pm ET. Serving all of Ohio.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="logo__mark logo__mark--footer">NPAG</span>
+      <span class="logo__rule" aria-hidden="true"></span>
+      <p>Neff Precision Appraisal Group · Cincinnati, Ohio · Ohio License #OH-00000000 <!-- PLACEHOLDER --></p>
+    </div>
+    <p class="site-footer__disclaimer">
+      The instant gap check produces a preliminary market estimate generated from comparable listing data. It is not an appraisal, not a certified opinion of value, and not a substitute for a licensed inspection. It should not be relied upon in an insurance claim, negotiation, or legal proceeding. Only a signed appraisal report prepared by a licensed Ohio appraiser constitutes a formal opinion of value. Comparable vehicle records displayed by this tool are illustrative.
+    </p>
+    <p class="site-footer__copyright">© 2026 Neff Precision Appraisal Group.</p>
+  </div>
+</footer>
+
+<script src="assets/js/gapcheck.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

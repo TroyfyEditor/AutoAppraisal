@@ -1,4 +1,4 @@
-/* main.js — DOM wiring only. All valuation logic lives in gapcheck.js. */
+/* assets/js/main.js — DOM wiring only. All valuation logic lives in gapcheck.js. */
 (function () {
   'use strict';
 

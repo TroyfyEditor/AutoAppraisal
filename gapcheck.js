@@ -1,4 +1,4 @@
-/* gapcheck.js
+/* assets/js/gapcheck.js
  * Pure functions only. No DOM access, no network calls.
  * Everything here is deterministic: hash(vin + salt) drives every
  * "random" choice so the same VIN + inputs always produce the same
